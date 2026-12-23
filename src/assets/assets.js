@@ -76,6 +76,9 @@ export const assets = {
 }
 
 export const cities = [
+    "Hyderabad",
+    "Mumbai",
+    "Delhi",
     "Dubai",
     "Singapore",
     "New York",
