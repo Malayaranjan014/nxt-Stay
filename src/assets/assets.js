@@ -1,4 +1,5 @@
 import logo from './logo.svg'
+// import logo from './Nxt-stay.png'
 import searchIcon from './searchIcon.svg'
 import userIcon from './userIcon.svg'
 import calenderIcon from './calenderIcon.svg'
