@@ -29,10 +29,10 @@ import roomImg1 from './roomImg1.png'
 import roomImg2 from './roomImg2.png'
 import roomImg3 from './roomImg3.png'
 import roomImg4 from './roomImg4.png'
-import roomImg5 from './roomImg5.png'
-import roomImg6 from './roomImg6.png'
-import roomImg7 from './roomImg7.png'
-import roomImg8 from './roomImg8.png'
+// import roomImg5 from './roomImg5.png'
+// import roomImg6 from './roomImg6.png'
+// import roomImg7 from './roomImg7.png'
+// import roomImg8 from './roomImg8.png'
 
 
 import regImage from './regImage.png'
@@ -139,19 +139,6 @@ export const userDummyData = {
 }
 
 // Hotel Dummy Data new 
-export const hotelDummyData = {
-    "_id": "67f76393197ac559e4089b72",
-    "name": "Urbanza Suites",
-    "address": "Main Road  123 Street , 23 Colony",
-    "contact": "+0123456789",
-    "owner": userDummyData,
-    "city": "New York",
-    "createdAt": "2025-04-10T06:22:11.663Z",
-    "updatedAt": "2025-04-10T06:22:11.663Z",
-    "__v": 0
-}
-
-
 // export const hotelDummyData = {
 //     "_id": "67f76393197ac559e4089b72",
 //     "name": "Urbanza Suites",
@@ -165,119 +152,132 @@ export const hotelDummyData = {
 // }
 
 
-// List of 8 hotels new 
-export const hotelsDummyData = [
-    { ...hotelDummyData, _id: "hotel_1", name: "Urbanza Suites" },
-    { ...hotelDummyData, _id: "hotel_2", name: "Ocean Pearl Resort" },
-    { ...hotelDummyData, _id: "hotel_3", name: "The Royal Orchid" },
-    { ...hotelDummyData, _id: "hotel_4", name: "Skyline Residency" },
-    { ...hotelDummyData, _id: "hotel_5", name: "Maple Grand" },
-    { ...hotelDummyData, _id: "hotel_6", name: "Golden Sands Inn" },
-    { ...hotelDummyData, _id: "hotel_7", name: "Marina Bay Retreat" },
-    { ...hotelDummyData, _id: "hotel_8", name: "Kensington House" },
-]
+export const hotelDummyData = {
+    "_id": "67f76393197ac559e4089b72",
+    "name": "Urbanza Suites",
+    "address": "Main Road  123 Street , 23 Colony",
+    "contact": "+0123456789",
+    "owner": userDummyData,
+    "city": "New York",
+    "createdAt": "2025-04-10T06:22:11.663Z",
+    "updatedAt": "2025-04-10T06:22:11.663Z",
+    "__v": 0
+}
+
+
+// // List of 8 hotels new 
+// export const hotelsDummyData = [
+//     { ...hotelDummyData, _id: "hotel_1", name: "Urbanza Suites" },
+//     { ...hotelDummyData, _id: "hotel_2", name: "Ocean Pearl Resort" },
+//     { ...hotelDummyData, _id: "hotel_3", name: "The Royal Orchid" },
+//     { ...hotelDummyData, _id: "hotel_4", name: "Skyline Residency" },
+//     { ...hotelDummyData, _id: "hotel_5", name: "Maple Grand" },
+//     { ...hotelDummyData, _id: "hotel_6", name: "Golden Sands Inn" },
+//     { ...hotelDummyData, _id: "hotel_7", name: "Marina Bay Retreat" },
+//     { ...hotelDummyData, _id: "hotel_8", name: "Kensington House" },
+// ]
 
 
 
 // 8 rooms, one for each hotel new 
-export const roomsDummyData = [
-    {
-        "_id": "room_1",
-        "hotel": hotelsDummyData[0],
-        "roomType": "Double Bed",
-        "pricePerNight": 399,
-        "amenities": ["Room Service", "Mountain View", "Pool Access"],
-        "images": [roomImg1, roomImg2, roomImg3, roomImg4],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:26:04.013Z",
-        "updatedAt": "2025-04-10T06:26:04.013Z",
-        "__v": 0
-    },
-    {
-        "_id": "room_2",
-        "hotel": hotelsDummyData[1],
-        "roomType": "Double Bed",
-        "pricePerNight": 299,
-        "amenities": ["Room Service", "Mountain View", "Pool Access"],
-        "images": [roomImg2, roomImg3, roomImg4, roomImg1],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:25:22.593Z",
-        "updatedAt": "2025-04-10T06:25:22.593Z",
-        "__v": 0
-    },
-    {
-        "_id": "room_3",
-        "hotel": hotelsDummyData[2],
-        "roomType": "Double Bed",
-        "pricePerNight": 249,
-        "amenities": ["Free WiFi", "Free Breakfast", "Room Service"],
-        "images": [roomImg3, roomImg4, roomImg1, roomImg2],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:24:06.285Z",
-        "updatedAt": "2025-04-10T06:24:06.285Z",
-        "__v": 0
-    },
-    {
-        "_id": "room_4",
-        "hotel": hotelsDummyData[3],
-        "roomType": "Single Bed",
-        "pricePerNight": 199,
-        "amenities": ["Free WiFi", "Room Service", "Pool Access"],
-        "images": [roomImg4, roomImg1, roomImg2, roomImg3],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:23:20.252Z",
-        "updatedAt": "2025-04-10T06:23:20.252Z",
-        "__v": 0
-    },
-    {
-        "_id": "room_5",
-        "hotel": hotelsDummyData[4],
-        "roomType": "Double Bed",
-        "pricePerNight": 399,
-        "amenities": ["Room Service", "Mountain View", "Pool Access"],
-        "images": [roomImg5, roomImg2, roomImg3, roomImg4],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:26:04.013Z",
-        "updatedAt": "2025-04-10T06:26:04.013Z",
-        "__v": 0
-    },
-    {
-        "_id": "room_6",
-        "hotel": hotelsDummyData[5],
-        "roomType": "Double Bed",
-        "pricePerNight": 299,
-        "amenities": ["Room Service", "Mountain View", "Pool Access"],
-        "images": [roomImg6, roomImg3, roomImg4, roomImg1],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:25:22.593Z",
-        "updatedAt": "2025-04-10T06:25:22.593Z",
-        "__v": 0
-    },
-    {
-        "_id": "room_7",
-        "hotel": hotelsDummyData[6],
-        "roomType": "Double Bed",
-        "pricePerNight": 249,
-        "amenities": ["Free WiFi", "Free Breakfast", "Room Service"],
-        "images": [roomImg7, roomImg4, roomImg1, roomImg2],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:24:06.285Z",
-        "updatedAt": "2025-04-10T06:24:06.285Z",
-        "__v": 0
-    },
-    {
-        "_id": "room_8",
-        "hotel": hotelsDummyData[7],
-        "roomType": "Single Bed",
-        "pricePerNight": 199,
-        "amenities": ["Free WiFi", "Room Service", "Pool Access"],
-        "images": [roomImg8, roomImg1, roomImg2, roomImg3],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:23:20.252Z",
-        "updatedAt": "2025-04-10T06:23:20.252Z",
-        "__v": 0
-    }
-]
+// export const roomsDummyData = [
+//     {
+//         "_id": "room_1",
+//         "hotel": hotelsDummyData[0],
+//         "roomType": "Double Bed",
+//         "pricePerNight": 399,
+//         "amenities": ["Room Service", "Mountain View", "Pool Access"],
+//         "images": [roomImg1, roomImg2, roomImg3, roomImg4],
+//         "isAvailable": true,
+//         "createdAt": "2025-04-10T06:26:04.013Z",
+//         "updatedAt": "2025-04-10T06:26:04.013Z",
+//         "__v": 0
+//     },
+//     {
+//         "_id": "room_2",
+//         "hotel": hotelsDummyData[1],
+//         "roomType": "Double Bed",
+//         "pricePerNight": 299,
+//         "amenities": ["Room Service", "Mountain View", "Pool Access"],
+//         "images": [roomImg2, roomImg3, roomImg4, roomImg1],
+//         "isAvailable": true,
+//         "createdAt": "2025-04-10T06:25:22.593Z",
+//         "updatedAt": "2025-04-10T06:25:22.593Z",
+//         "__v": 0
+//     },
+//     {
+//         "_id": "room_3",
+//         "hotel": hotelsDummyData[2],
+//         "roomType": "Double Bed",
+//         "pricePerNight": 249,
+//         "amenities": ["Free WiFi", "Free Breakfast", "Room Service"],
+//         "images": [roomImg3, roomImg4, roomImg1, roomImg2],
+//         "isAvailable": true,
+//         "createdAt": "2025-04-10T06:24:06.285Z",
+//         "updatedAt": "2025-04-10T06:24:06.285Z",
+//         "__v": 0
+//     },
+//     {
+//         "_id": "room_4",
+//         "hotel": hotelsDummyData[3],
+//         "roomType": "Single Bed",
+//         "pricePerNight": 199,
+//         "amenities": ["Free WiFi", "Room Service", "Pool Access"],
+//         "images": [roomImg4, roomImg1, roomImg2, roomImg3],
+//         "isAvailable": true,
+//         "createdAt": "2025-04-10T06:23:20.252Z",
+//         "updatedAt": "2025-04-10T06:23:20.252Z",
+//         "__v": 0
+//     },
+//     {
+//         "_id": "room_5",
+//         "hotel": hotelsDummyData[4],
+//         "roomType": "Double Bed",
+//         "pricePerNight": 399,
+//         "amenities": ["Room Service", "Mountain View", "Pool Access"],
+//         "images": [roomImg5, roomImg2, roomImg3, roomImg4],
+//         "isAvailable": true,
+//         "createdAt": "2025-04-10T06:26:04.013Z",
+//         "updatedAt": "2025-04-10T06:26:04.013Z",
+//         "__v": 0
+//     },
+//     {
+//         "_id": "room_6",
+//         "hotel": hotelsDummyData[5],
+//         "roomType": "Double Bed",
+//         "pricePerNight": 299,
+//         "amenities": ["Room Service", "Mountain View", "Pool Access"],
+//         "images": [roomImg6, roomImg3, roomImg4, roomImg1],
+//         "isAvailable": true,
+//         "createdAt": "2025-04-10T06:25:22.593Z",
+//         "updatedAt": "2025-04-10T06:25:22.593Z",
+//         "__v": 0
+//     },
+//     {
+//         "_id": "room_7",
+//         "hotel": hotelsDummyData[6],
+//         "roomType": "Double Bed",
+//         "pricePerNight": 249,
+//         "amenities": ["Free WiFi", "Free Breakfast", "Room Service"],
+//         "images": [roomImg7, roomImg4, roomImg1, roomImg2],
+//         "isAvailable": true,
+//         "createdAt": "2025-04-10T06:24:06.285Z",
+//         "updatedAt": "2025-04-10T06:24:06.285Z",
+//         "__v": 0
+//     },
+//     {
+//         "_id": "room_8",
+//         "hotel": hotelsDummyData[7],
+//         "roomType": "Single Bed",
+//         "pricePerNight": 199,
+//         "amenities": ["Free WiFi", "Room Service", "Pool Access"],
+//         "images": [roomImg8, roomImg1, roomImg2, roomImg3],
+//         "isAvailable": true,
+//         "createdAt": "2025-04-10T06:23:20.252Z",
+//         "updatedAt": "2025-04-10T06:23:20.252Z",
+//         "__v": 0
+//     }
+// ]
 
 
 
@@ -290,107 +290,60 @@ export const roomsDummyData = [
 
 
 // Rooms Dummy Data
-// export const roomsDummyData = [
-//     {
-//         "_id": "67f7647c197ac559e4089b96",
-//         "hotel": hotelDummyData[0],
-//         "roomType": "Double Bed",
-//         "pricePerNight": 399,
-//         "amenities": ["Room Service", "Mountain View", "Pool Access"],
-//         "images": [roomImg1, roomImg2, roomImg3, roomImg4],
-//         "isAvailable": true,
-//         "createdAt": "2025-04-10T06:26:04.013Z",
-//         "updatedAt": "2025-04-10T06:26:04.013Z",
-//         "__v": 0
-//     },
-//     {
-//         "_id": "67f76452197ac559e4089b8e",
-//         "hotel": hotelDummyData[1],
-//         "roomType": "Double Bed",
-//         "pricePerNight": 299,
-//         "amenities": ["Room Service", "Mountain View", "Pool Access"],
-//         "images": [roomImg2, roomImg3, roomImg4, roomImg1],
-//         "isAvailable": true,
-//         "createdAt": "2025-04-10T06:25:22.593Z",
-//         "updatedAt": "2025-04-10T06:25:22.593Z",
-//         "__v": 0
-//     },
-//     {
-//         "_id": "67f76406197ac559e4089b82",
-//         "hotel": hotelDummyData[2],
-//         "roomType": "Double Bed",
-//         "pricePerNight": 249,
-//         "amenities": ["Free WiFi", "Free Breakfast", "Room Service"],
-//         "images": [roomImg3, roomImg4, roomImg1, roomImg2],
-//         "isAvailable": true,
-//         "createdAt": "2025-04-10T06:24:06.285Z",
-//         "updatedAt": "2025-04-10T06:24:06.285Z",
-//         "__v": 0
-//     },
-//     {
-//         "_id": "67f763d8197ac559e4089b7a",
-//         "hotel": hotelDummyData[3],
-//         "roomType": "Single Bed",
-//         "pricePerNight": 199,
-//         "amenities": ["Free WiFi", "Room Service", "Pool Access"],
-//         "images": [roomImg4, roomImg1, roomImg2, roomImg3],
-//         "isAvailable": true,
-//         "createdAt": "2025-04-10T06:23:20.252Z",
-//         "updatedAt": "2025-04-10T06:23:20.252Z",
-//         "__v": 0
-//     },
+export const roomsDummyData = [
+    {
+        "_id": "67f7647c197ac559e4089b96",
+        "hotel": hotelDummyData,
+        "roomType": "Double Bed",
+        "pricePerNight": 399,
+        "amenities": ["Room Service", "Mountain View", "Pool Access"],
+        "images": [roomImg1, roomImg2, roomImg3, roomImg4],
+        "isAvailable": true,
+        "createdAt": "2025-04-10T06:26:04.013Z",
+        "updatedAt": "2025-04-10T06:26:04.013Z",
+        "__v": 0
+    },
+    {
+        "_id": "67f76452197ac559e4089b8e",
+        "hotel": hotelDummyData,
+        "roomType": "Double Bed",
+        "pricePerNight": 299,
+        "amenities": ["Room Service", "Mountain View", "Pool Access"],
+        "images": [roomImg2, roomImg3, roomImg4, roomImg1],
+        "isAvailable": true,
+        "createdAt": "2025-04-10T06:25:22.593Z",
+        "updatedAt": "2025-04-10T06:25:22.593Z",
+        "__v": 0
+    },
+    {
+        "_id": "67f76406197ac559e4089b82",
+        "hotel": hotelDummyData,
+        "roomType": "Double Bed",
+        "pricePerNight": 249,
+        "amenities": ["Free WiFi", "Free Breakfast", "Room Service"],
+        "images": [roomImg3, roomImg4, roomImg1, roomImg2],
+        "isAvailable": true,
+        "createdAt": "2025-04-10T06:24:06.285Z",
+        "updatedAt": "2025-04-10T06:24:06.285Z",
+        "__v": 0
+    },
+    {
+        "_id": "67f763d8197ac559e4089b7a",
+        "hotel": hotelDummyData,
+        "roomType": "Single Bed",
+        "pricePerNight": 199,
+        "amenities": ["Free WiFi", "Room Service", "Pool Access"],
+        "images": [roomImg4, roomImg1, roomImg2, roomImg3],
+        "isAvailable": true,
+        "createdAt": "2025-04-10T06:23:20.252Z",
+        "updatedAt": "2025-04-10T06:23:20.252Z",
+        "__v": 0
+    } 
 
-//     {
-//         "_id": "67f7647c197ac559e4089b96",
-//         "hotel": hotelDummyData[4],
-//         "roomType": "Double Bed",
-//         "pricePerNight": 399,
-//         "amenities": ["Room Service", "Mountain View", "Pool Access"],
-//         "images": [roomImg1, roomImg2, roomImg3, roomImg4],
-//         "isAvailable": true,
-//         "createdAt": "2025-04-10T06:26:04.013Z",
-//         "updatedAt": "2025-04-10T06:26:04.013Z",
-//         "__v": 0
-//     },
-//     {
-//         "_id": "67f76452197ac559e4089b8e",
-//         "hotel": hotelDummyData[5],
-//         "roomType": "Double Bed",
-//         "pricePerNight": 299,
-//         "amenities": ["Room Service", "Mountain View", "Pool Access"],
-//         "images": [roomImg2, roomImg3, roomImg4, roomImg1],
-//         "isAvailable": true,
-//         "createdAt": "2025-04-10T06:25:22.593Z",
-//         "updatedAt": "2025-04-10T06:25:22.593Z",
-//         "__v": 0
-//     },
-//     {
-//         "_id": "67f76406197ac559e4089b82",
-//         "hotel": hotelDummyData[6],
-//         "roomType": "Double Bed",
-//         "pricePerNight": 249,
-//         "amenities": ["Free WiFi", "Free Breakfast", "Room Service"],
-//         "images": [roomImg3, roomImg4, roomImg1, roomImg2],
-//         "isAvailable": true,
-//         "createdAt": "2025-04-10T06:24:06.285Z",
-//         "updatedAt": "2025-04-10T06:24:06.285Z",
-//         "__v": 0
-//     },
-//     {
-//         "_id": "67f763d8197ac559e4089b7a",
-//         "hotel": hotelDummyData[7],
-//         "roomType": "Single Bed",
-//         "pricePerNight": 199,
-//         "amenities": ["Free WiFi", "Room Service", "Pool Access"],
-//         "images": [roomImg4, roomImg1, roomImg2, roomImg3],
-//         "isAvailable": true,
-//         "createdAt": "2025-04-10T06:23:20.252Z",
-//         "updatedAt": "2025-04-10T06:23:20.252Z",
-//         "__v": 0
-//     }
+   
 
 
-// ]
+]
 
 
 
