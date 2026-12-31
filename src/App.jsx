@@ -6,6 +6,7 @@ import Footer from './components/Footer';
 import AllRooms from './pages/AllRooms';
 import RoomDetails from './pages/RoomDetails';
 import MyBooking from './pages/MyBooking';
+import HotelRegistation from './components/HotelRegistation';
 
 const App = () => {
 
@@ -18,6 +19,11 @@ const App = () => {
     
     <div>
       { !isOwnerPath && <Navbar /> }
+
+      {/* for register popup */}
+      { false && <HotelRegistation />}
+
+      {/* for different navigates routes  */}
       <div className='min-h-[70vh]'>
         <Routes>
             <Route path="/" element={<Home />} />
