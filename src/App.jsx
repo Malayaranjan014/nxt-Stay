@@ -7,6 +7,10 @@ import AllRooms from './pages/AllRooms';
 import RoomDetails from './pages/RoomDetails';
 import MyBooking from './pages/MyBooking';
 import HotelRegistation from './components/HotelRegistation';
+import Layout from './pages/hotelOwner/Layout';
+import Dashboard from './pages/hotelOwner/Dashboard';
+import Addroom from './pages/hotelOwner/Addroom';
+import ListRoom from './pages/hotelOwner/ListRoom';
 
 const App = () => {
 
@@ -30,6 +34,16 @@ const App = () => {
             <Route path="/rooms" element={<AllRooms />} />
             <Route path="/room/:id" element={<RoomDetails />} />
             <Route path="/my-bookings" element={<MyBooking />} />
+            <Route path='/owner' element={<Layout />}>
+
+                <Route index element={<Dashboard />} />
+                <Route path='add-room' element={<Addroom />} />
+                <Route path='list-room' element={<ListRoom  />} />
+
+
+
+
+            </Route>
 
         </Routes>
 
